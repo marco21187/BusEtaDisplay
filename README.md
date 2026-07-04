@@ -117,16 +117,6 @@ BusEtaDisplay/
 - `U8g2lib.h`：啟用 Arduino_GFX UTF-8 / CJK 字體支援的小型 shim
 - `README.md`：本說明文件
 
-## Screenshots
-
-實機畫面：
-
-> TODO: 加入 ESP32-S3 屏幕實機相片
-
-設定頁：
-
-> TODO: 加入手機設定頁截圖
-
 ## Troubleshooting
 
 ### 編譯時顯示 Sketch too big
